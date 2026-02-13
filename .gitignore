@@ -6,3 +6,4 @@ Report.zip
 .DS_Store
 __pycache__/
 .ipynb_checkpoints/
+Report/1. Order book analysis/*.data
